@@ -1,10 +1,10 @@
-# CodePulse AI - Intelligent Code Manager 🚀
+# CodePulse AI - Intelligent Code Manager 
 
 CodePulse AI is a premium, real-time code review and developer growth platform. Powered by the **Groq API (Llama 3.3 70B)**, it provides deep, context-aware analysis for multiple programming languages including JavaScript, Python, and C++.
 
-![Project Preview](https://raw.githubusercontent.com/mortalsking/Code_Review-/main/public/preview.png) *(Note: Add your own screenshot here)*
 
-## ✨ Key Features
+
+##  Key Features
 
 - **Multi-Language Support**: Intelligent reviews for JS, Python, and C++ with language-specific anti-pattern detection.
 - **Path to Mastery**: A dynamic dashboard that assesses your **Code Health**, **Modern Standards**, and **Best Practices** in real-time.
@@ -12,7 +12,7 @@ CodePulse AI is a premium, real-time code review and developer growth platform. 
 - **Premium UI**: Sleek dark-mode interface with glassmorphism, neon accents, and smooth Framer Motion animations.
 - **One-Click Analysis**: Simple "Run AI Review" workflow with a clean, distraction-free editor.
 
-## 🛠️ Technology Stack
+##  Technology Stack
 
 - **Frontend**: React 18 + Vite
 - **Styling**: Vanilla CSS (Custom Design System)
@@ -20,7 +20,7 @@ CodePulse AI is a premium, real-time code review and developer growth platform. 
 - **Animations**: Framer Motion
 - **AI Integration**: Groq Cloud (Llama-3.3-70b-versatile)
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -62,7 +62,7 @@ CodePulse AI is a premium, real-time code review and developer growth platform. 
 4. **Explore Insights**: Review the "AI Insights" panel for issues, suggestions, and praises.
 5. **Track Progress**: Watch your "Path to Mastery" scores update dynamically based on the quality of your code.
 
-## 🛡️ Security Note
+##  Security Note
 
 The `.env` file is included in `.gitignore` to prevent your API key from being exposed on GitHub. **Never commit your API key to a public repository.**
 
